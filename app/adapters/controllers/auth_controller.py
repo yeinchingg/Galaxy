@@ -14,7 +14,7 @@ router = APIRouter(prefix="/auth", tags=["Authentication"])
 
 load_dotenv()  
 
-SECRET_KEY = os.getenv("JWT_SECRET", "your_fallback_secret_key")
+SECRET_KEY = os.getenv("JWT_SECRET")
 ALGORITHM = "HS256"
 
 def create_access_token(data: dict):
@@ -93,7 +93,7 @@ def login_user(data: UserAuthRequest):
         "user_id": user["user_id"],
         "username": user["username"],
         "role": user["role_type"],
-        "token": token,  # <--- 加上 token
+        "token": token, 
     }
 
 

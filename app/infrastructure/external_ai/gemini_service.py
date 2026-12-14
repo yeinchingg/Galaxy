@@ -4,10 +4,11 @@ from google.genai import types
 from app.domain.interfaces.ai_interface import IAIService
 
 
+
 GENERATION_MODELS = [
-    "gemini-flash-lite-latest",  # 備援：最新輕量版 Flash-Lite
-    "gemini-2.5-flash",  # 首選：穩定版 2.5 Flash
-    "gemini-flash-latest",  # 備援：最新 Flash 別名
+    "gemini-3.5-flash-lite",  # 備援 1：新版 Flash-Lite
+    "gemini-3.8-flash",      # 首選：新版 Flash 主力
+    "gemini-3.1-flash-lite",  # 備援 2：輕量備援版
 ]
 EMBEDDING_MODEL = "gemini-embedding-001"
 REQUEST_TIMEOUT_MS = 15_000
